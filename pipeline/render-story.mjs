@@ -7,7 +7,7 @@ import { resolve } from 'node:path'
 // Link stickers CANNOT be added via the API, so a Story published through the Routine shows the
 // image only. For a tappable link, post the Story manually in the app and add a link sticker to
 // samgov-hunter.com in the clear bottom band (the down-chevron cue marks the spot).
-const CHROME = '/opt/pw-browsers/chromium-1194/chrome-linux/chrome'
+const CHROME = '/opt/pw-browsers/chromium'
 const FONT_DIR = new URL('./fonts', import.meta.url).pathname
 const b64 = (f) => readFileSync(`${FONT_DIR}/${f}`).toString('base64')
 const FONT = { bold: b64('InterTight-Bold.woff'), med: b64('InterTight-Medium.woff'), mono: b64('JetBrainsMono-SemiBold.woff') }

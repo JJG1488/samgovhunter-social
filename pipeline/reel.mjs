@@ -102,7 +102,7 @@ const SCRATCH = new URL('.', import.meta.url).pathname
 const htmlPath = SCRATCH + 'reel.html'
 writeFileSync(htmlPath, html)
 
-const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium-1194/chrome-linux/chrome', args: ['--no-sandbox', '--force-color-profile=srgb'] })
+const browser = await chromium.launch({ executablePath: '/opt/pw-browsers/chromium', args: ['--no-sandbox', '--force-color-profile=srgb'] })
 const ctx = await browser.newContext({ viewport: { width: W, height: H }, deviceScaleFactor: 1 })
 const page = await ctx.newPage()
 await page.goto('file://' + resolve(htmlPath))

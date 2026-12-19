@@ -1,7 +1,7 @@
 import { chromium } from 'playwright-core'
 import { readFileSync, writeFileSync } from 'node:fs'
 
-const CHROME = '/opt/pw-browsers/chromium-1194/chrome-linux/chrome'
+const CHROME = '/opt/pw-browsers/chromium'
 const FONT_DIR = '/home/user/samgov-hunter/app/_og/fonts'
 const OUT_DIR = '/tmp/claude-0/-home-user-samgov-hunter/e5b04139-b149-5843-b4bd-e91f3f4c2cc3/scratchpad/ig'
 

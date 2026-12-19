@@ -2,7 +2,7 @@ import { chromium } from 'playwright-core'
 import { readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 
-const CHROME = '/opt/pw-browsers/chromium-1194/chrome-linux/chrome'
+const CHROME = '/opt/pw-browsers/chromium'
 const FONT_DIR = new URL('./fonts', import.meta.url).pathname
 const b64 = (f) => readFileSync(`${FONT_DIR}/${f}`).toString('base64')
 const FONT = { bold: b64('InterTight-Bold.woff'), med: b64('InterTight-Medium.woff'), mono: b64('JetBrainsMono-SemiBold.woff') }

@@ -1,5 +1,5 @@
 import { chromium } from 'playwright-core'
-const CHROME = '/opt/pw-browsers/chromium-1194/chrome-linux/chrome'
+const CHROME = '/opt/pw-browsers/chromium'
 const DIR = '/tmp/claude-0/-home-user-samgov-hunter/e5b04139-b149-5843-b4bd-e91f3f4c2cc3/scratchpad/ig'
 const slug = process.argv[2] || 'set-asides'
 const quality = Number(process.argv[3] || 92)
